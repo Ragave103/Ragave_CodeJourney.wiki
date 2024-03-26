@@ -12,15 +12,15 @@ This line should contain space-separated strings representing individual license
 3.  NUMERIC: This part represents the numerical component of the license plate and must consist of digits only.
 4.  Hyphen ("-"): This symbol separates the alphanumeric and numeric parts.* 
 
-**### Example Input:**
+### Example Input:
 
 ABC123-456 XYZ987-654
 
-**### Outputs:**
+### Outputs:
 
 The program calculates the sum of digits present in all the numerical components (NUMERIC parts) of the provided license plates. This sum is then printed to the console.
 
-**### Example Output:**
+### Example Output:
 
 30  // (1 + 2 + 3 + 4 + 5 + 6 + 9 + 8 + 7 + 6)
 
